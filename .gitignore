@@ -1,0 +1,7 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal settings (never share your own settings.json — it has your permissions)
+settings.json
+settings.local.json
